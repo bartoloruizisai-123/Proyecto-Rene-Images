@@ -1,0 +1,32 @@
+<%- include("templates/header.ejs", {titulo: "Nuevo Usuario"}) %>
+<main class="container my-5" id="maincontent" tabindex="-1">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h1 class="h3 mb-3">Crear nuevo usuario</h1>
+                    <form method="POST" action="/nuevoUsuario" enctype="multipart/form-data" aria-labelledby="form-title">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo electrónico</label>
+                            <input type="email" id="email" name="email" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="mb-3">
+                            <label for="avatar" class="form-label">Foto de perfil (opcional)</label>
+                            <input type="file" id="avatar" name="avatar" accept="image/*" class="form-control" aria-label="Subir foto de perfil">
+                            <div id="avatarHelp" class="form-text">Formatos comunes: JPG, PNG. Máx recomendado 2MB.</div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-primary" aria-label="Crear usuario">Crear usuario</button>
+                            <a href="/usuarios" class="btn btn-secondary" aria-label="Volver a la lista de usuarios">Cancelar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<%- include("templates/footer.ejs") %>

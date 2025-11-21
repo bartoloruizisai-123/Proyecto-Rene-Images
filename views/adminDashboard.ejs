@@ -1,0 +1,51 @@
+<%- include("templates/header.ejs", {titulo: "Panel Administrativo", user: user}) %>
+<main class="container my-5" id="maincontent" tabindex="-1">
+  <div class="row">
+    <div class="col-12">
+      <h1 class="h3 mb-4">Panel Administrativo</h1>
+      <div class="alert alert-info">
+        Bienvenido <strong><%= user.username %></strong>. Tienes acceso completo a todas las funcionalidades.
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4 my-4">
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card text-center h-100">
+        <div class="card-body">
+          <h5 class="card-title">Productos</h5>
+          <p class="card-text">Gestiona el catálogo</p>
+          <a href="/productos" class="btn btn-primary">Ver</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card text-center h-100">
+        <div class="card-body">
+          <h5 class="card-title">Usuarios</h5>
+          <p class="card-text">Gestiona usuarios del sistema</p>
+          <a href="/usuarios" class="btn btn-primary">Ver</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card text-center h-100">
+        <div class="card-body">
+          <h5 class="card-title">Nuevo Producto</h5>
+          <p class="card-text">Crear producto</p>
+          <a href="/nuevoProducto" class="btn btn-success">Crear</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card text-center h-100">
+        <div class="card-body">
+          <h5 class="card-title">Nuevo Usuario</h5>
+          <p class="card-text">Registrar usuario</p>
+          <a href="/nuevoUsuario" class="btn btn-success">Crear</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<%- include("templates/footer.ejs") %>
